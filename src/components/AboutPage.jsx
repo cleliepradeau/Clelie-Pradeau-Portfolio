@@ -1,4 +1,4 @@
-import { foldersUrl } from "../navigation";
+import { foldersUrl } from "../navigation.js";
 import { useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 
@@ -149,7 +149,7 @@ function FlipCard({ item, index }) {
 
 // Page personnelle
 
-function About() {
+function AboutPage() {
   const reduced = useReducedMotion();
 
   return (
@@ -263,4 +263,4 @@ function About() {
   );
 }
 
-export default About;
+export default AboutPage;

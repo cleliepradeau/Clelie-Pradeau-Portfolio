@@ -1,4 +1,4 @@
-import FolderCard from "./cards/FolderCard";
+import FolderCard from "./cards/FolderCard.jsx";
 
 // Positions pour 4 projets maximum
 const smallPositions = [

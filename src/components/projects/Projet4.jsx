@@ -1,10 +1,10 @@
 import { useRef } from "react";
 import { motion, useReducedMotion } from "motion/react";
 
-import mockup from "../../assets/Hiero/mockup.png";
-import mockupRose from "../../assets/Hiero/mockup-rose.png";
-import mockupBleu from "../../assets/Hiero/mockup-bleu.png";
-import mockupVert from "../../assets/Hiero/mockup-vert.png";
+import mockup from "../../assets/hiero/mockup.png";
+import mockupRose from "../../assets/hiero/mockup-rose.png";
+import mockupBleu from "../../assets/hiero/mockup-bleu.png";
+import mockupVert from "../../assets/hiero/mockup-vert.png";
 
 // Informations du dossier
 

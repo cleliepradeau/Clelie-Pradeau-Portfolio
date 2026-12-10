@@ -1,4 +1,4 @@
-import { foldersUrl } from "../navigation";
+import { foldersUrl } from "../navigation.js";
 function ProjectLayout({ project, children }) {
   const ink = ["#4B1118", "#A5425D", "#190300"].includes(project.color)
     ? "#FFF3F3"

@@ -1,4 +1,4 @@
-import { projectUrl } from "../../navigation";
+import { projectUrl } from "../../navigation.js";
 import { motion, useTransform } from "motion/react";
 
 function FolderCard({ project, index, total, progress, reduced }) {

@@ -1,10 +1,10 @@
-import { foldersUrl } from "./navigation";
+import { foldersUrl } from "./navigation.js";
 import { useLayoutEffect, useRef } from "react";
 import { useScroll, useReducedMotion } from "motion/react";
-import Hero from "./components/Hero";
-import Folders from "./components/Folders";
-import ProjectLayout from "./components/ProjectLayout";
-import About from "./components/About.jsx";
+import Hero from "./components/Hero.jsx";
+import Folders from "./components/Folders.jsx";
+import ProjectLayout from "./components/ProjectLayout.jsx";
+import AboutPage from "./components/AboutPage.jsx";
 
 window.history.scrollRestoration = "manual";
 
@@ -69,7 +69,7 @@ function App() {
   const slug = new URLSearchParams(window.location.search).get("projet");
 
   if (slug === "clelie") {
-    return <About />;
+    return <AboutPage />;
   }
 
   const project = projects.find((item) => item.slug === slug);

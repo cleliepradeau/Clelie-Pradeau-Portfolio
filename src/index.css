@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-noir: #190300;
+  --color-bordeaux: #4B1118;
+  --color-taupe: #9C777B;
+  --color-prune: #A5425D;
+  --color-rose: #FF73A2;
+  --color-blanc-rose: #FFF3F3;
+  --font-title: "canora-frente", cursive;
+  --font-body: "Inter", sans-serif;
+
+  /* Couleurs du projet UGC Miam */
+  --color-ugc-rouge: #B92029;
+  --color-ugc-jaune: #ECAA2A;
+  --color-ugc-creme: #F8F5E9;
+  --color-ugc-noir: #252525;
+}
+
+@layer base {
+  body {
+    background: var(--color-bordeaux);
+    font-family: var(--font-body);
+  }
+
+  a:focus-visible {
+    outline: none;
+    text-decoration: underline;
+  }
+}

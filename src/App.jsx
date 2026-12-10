@@ -1,9 +1,10 @@
+import { foldersUrl } from "./navigation";
 import { useLayoutEffect, useRef } from "react";
 import { useScroll, useReducedMotion } from "motion/react";
 import Hero from "./components/Hero";
 import Folders from "./components/Folders";
 import ProjectLayout from "./components/ProjectLayout";
-import About from "./components/About";
+import About from "./components/About.jsx";
 
 window.history.scrollRestoration = "manual";
 
@@ -65,7 +66,7 @@ function Home() {
 }
 
 function App() {
-  const slug = window.location.pathname.split("/").filter(Boolean)[1];
+  const slug = new URLSearchParams(window.location.search).get("projet");
 
   if (slug === "clelie") {
     return <About />;
@@ -83,11 +84,11 @@ function App() {
     );
   }
 
-  if (window.location.pathname.startsWith("/projets/")) {
+  if (slug !== null) {
     return (
       <main className="text-blanc-rose p-10">
         Projet introuvable.
-        <a href="/?dossiers=1"> ← Retour</a>
+        <a href={foldersUrl}> ← Retour</a>
       </main>
     );
   }

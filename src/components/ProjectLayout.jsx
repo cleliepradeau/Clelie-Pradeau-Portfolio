@@ -1,3 +1,4 @@
+import { foldersUrl } from "../navigation";
 function ProjectLayout({ project, children }) {
   const ink = ["#4B1118", "#A5425D", "#190300"].includes(project.color)
     ? "#FFF3F3"
@@ -12,7 +13,7 @@ function ProjectLayout({ project, children }) {
       }}
     >
       <a
-        href="/?dossiers=1"
+        href={foldersUrl}
         aria-label="Retour aux dossiers"
         className="inline-block px-8 py-6 text-3xl transition-transform hover:-translate-x-1"
       >

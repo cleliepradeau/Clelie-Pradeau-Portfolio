@@ -30,6 +30,6 @@ Canora est chargée avec le lien Adobe fourni et Inter via Google Fonts. Le nom 
 
 Les dix projets et leurs visuels sont fictifs. L'accueil reprend les tracés SVG reconstruits à partir du Figma. Il n'y a pas de catégories ni de page de présentation personnelle.
 
-Les URL sont des liens classiques, sans React Router. En développement Vite les sert automatiquement. Pour héberger la version `npm run build`, configure une réécriture des URL `/projets/*` vers `/index.html` sur ton hébergeur (SPA fallback). Un exemple `_redirects` pour Netlify est fourni.
+Les dossiers utilisent le paramètre `?projet=slug` sur l’URL d’accueil du portfolio. Les liens directs et le rechargement fonctionnent sur GitHub Pages avec le chemin de base défini dans `vite.config.js`.
 
 Vérifications : syntaxe et chemins locaux contrôlés ; installation des dépendances et rendu navigateur non vérifiés dans l'environnement de création.

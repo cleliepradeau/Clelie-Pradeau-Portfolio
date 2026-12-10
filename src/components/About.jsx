@@ -1,11 +1,12 @@
+import { foldersUrl } from "../navigation";
 import { useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 
-import avatar from "../assets/About/avatar 1.png";
-import sac from "../assets/About/sac.png";
-import photo from "../assets/About/photo.png";
-import ordi from "../assets/About/ordi 1.png";
-import deco from "../assets/About/217e592b3d597768047d86f7289cf99c.jpg";
+import avatar from "../assets/about/avatar 1.png";
+import sac from "../assets/about/sac.png";
+import photo from "../assets/about/photo.png";
+import ordi from "../assets/about/ordi 1.png";
+import deco from "../assets/about/217e592b3d597768047d86f7289cf99c.jpg";
 
 // Mes inspirations
 
@@ -156,7 +157,7 @@ function About() {
       {/* Retour aux dossiers */}
 
       <a
-        href="/?dossiers=1"
+        href={foldersUrl}
         className="absolute top-6 left-6 z-20 text-sm font-medium hover:underline md:top-8 md:left-12"
       >
         ← Retour aux dossiers

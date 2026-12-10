@@ -1,3 +1,4 @@
+import { projectUrl } from "../../navigation";
 import { motion, useTransform } from "motion/react";
 
 function FolderCard({ project, index, total, progress, reduced }) {
@@ -38,7 +39,7 @@ function FolderCard({ project, index, total, progress, reduced }) {
       className="pointer-events-auto w-full max-w-[var(--folder-mobile)] sm:max-w-[var(--folder-desktop)]"
     >
       <motion.a
-        href={`/projets/${project.slug}`}
+        href={projectUrl(project.slug)}
         whileHover={reduced ? undefined : { scale: 1.07 }}
         whileTap={reduced ? undefined : { scale: 0.97 }}
         transition={{ duration: 0.16 }}
